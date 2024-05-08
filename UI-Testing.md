@@ -63,4 +63,6 @@ make sure we don't introduce new issues by working in the dark and manually test
 According to our tests, there are issues with Webkit (Safari, Epiphany) on both Mac and Linux (Windows testing is coming later).
 We see that the input fields are colored incorrectly, and that there may be lines between the image tiles within the viewport.
 
+![Visual issues on webkit on desktop](https://github.com/Helioviewer-Project/helioviewer.org/blob/main/tests/hello_helioviewer.spec.ts-snapshots/Displays-initial-AIA-304-Image-1-webkit-linux.png)
+
 At this time, the recommendation is to use Chrome or Firefox instead of a webkit based browser if you experience these issues.
